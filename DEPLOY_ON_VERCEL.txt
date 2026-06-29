@@ -1,0 +1,16 @@
+Vercel deployment settings
+
+Framework Preset: Next.js
+Build Command: npm run build
+Output Directory: leave blank
+Install Command: npm install
+Root Directory: leave blank if package.json is at GitHub repository root
+
+Important:
+When uploading to GitHub, the first screen of your repository must show:
+- app/
+- package.json
+- tsconfig.json
+- README.md
+
+If these files are inside another folder, Vercel may fail or show 404.
